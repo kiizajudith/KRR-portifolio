@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyamanywa Regan Ronald | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a4b8c;
+            --primary-dark: #0a2a4d;
+            --primary-light: #2c6aa0;
+            --accent: #3a8dbc;
+            --accent-light: #5ca8d5;
+            --light: #e6f0fa;
+            --dark: #333333;
+            --text: #444444;
+            --background: #ffffff;
+            --gradient: linear-gradient(135deg, var(--primary), var(--accent));
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            color: var(--text);
+            background-color: var(--background);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background: var(--gradient);
+            color: white;
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo span {
+            color: var(--accent-light);
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 30px;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--accent-light);
+            transition: var(--transition);
+        }
+        
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 160px 0 100px;
+            background: var(--gradient);
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            animation: fadeIn 1s ease;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            animation: fadeIn 1.5s ease;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            animation: fadeIn 2s ease;
+        }
+        
+        .btn {
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            display: inline-block;
+        }
+        
+        .btn-primary {
+            background: white;
+            color: var(--primary);
+            box-shadow: var(--shadow);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .btn-outline {
+            border: 2px solid white;
+            color: white;
+        }
+        
+        .btn-outline:hover {
+            background: white;
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+        
+        .hero-shape {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M1200 120L0 16.48 0 0 1200 0 1200 120z' fill='%23ffffff'%3E%3C/path%3E%3C/svg%3E");
+            background-size: cover;
+        }
+        
+        /* Section Styles */
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            position: relative;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 70px;
+            height: 4px;
+            background: var(--accent);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        
+        .section-title p {
+            color: var(--text);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        .about-text h3 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .about-details {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .detail-card {
+            background: var(--light);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: var(--transition);
+        }
+        
+        .detail-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+        
+        .detail-card i {
+            font-size: 2rem;
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+        
+        /* Education & Experience */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .timeline:before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            width: 2px;
+            height: 100%;
+            background: var(--accent);
+            transform: translateX(-50%);
+        }
+        
+        .timeline-item {
+            width: 50%;
+            padding: 30px 40px;
+            position: relative;
+            animation: fadeIn 1s ease;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            padding-right: 70px;
+        }
+        
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            padding-left: 70px;
+        }
+        
+        .timeline-content {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            position: relative;
+            transition: var(--transition);
+        }
+        
+        .timeline-content:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .timeline-content:before {
+            content: '';
+            position: absolute;
+            top: 30px;
+            width: 20px;
+            height: 20px;
+            background: var(--primary);
+            border: 3px solid var(--accent);
+            border-radius: 50%;
+        }
+        
+        .timeline-item:nth-child(odd) .timeline-content:before {
+            right: -10px;
+        }
+        
+        .timeline-item:nth-child(even) .timeline-content:before {
+            left: -10px;
+        }
+        
+        .date {
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        /* Skills Section */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        
+        .skill-category {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .skill-category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .skill-category h3 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--light);
+        }
+        
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .skill-tag {
+            background: var(--light);
+            color: var(--primary);
+            padding: 8px 15px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+        
+        .skill-tag:hover {
+            background: var(--accent);
+            color: white;
+            transform: scale(1.05);
+        }
+        
+        /* Certificates */
+        .certificates-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        
+        .certificate-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-left: 4px solid var(--accent);
+        }
+        
+        .certificate-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .certificate-card h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .certificate-date {
+            color: var(--accent);
+            font-weight: 600;
+            display: block;
+            margin-bottom: 15px;
+        }
+        
+        /* References */
+        .references-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        
+        .reference-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: center;
+        }
+        
+        .reference-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .reference-card h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .reference-card p {
+            margin-bottom: 5px;
+        }
+        
+        .reference-contact {
+            margin-top: 15px;
+            color: var(--accent);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--primary-dark);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-section h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-section h3:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 2px;
+            background: var(--accent);
+        }
+        
+        .contact-info {
+            list-style: none;
+        }
+        
+        .contact-info li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-info i {
+            margin-right: 15px;
+            color: var(--accent);
+            font-size: 1.2rem;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            transition: var(--transition);
+        }
+        
+        .social-links a:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .timeline:before {
+                left: 30px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 0;
+            }
+            
+            .timeline-item:nth-child(even) {
+                left: 0;
+            }
+            
+            .timeline-content:before {
+                left: -10px !important;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .about-details {
+                grid-template-columns: 1fr;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">KRR <span>Portfolio</span></div>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Kyamanywa Regan Ronald</h1>
+                <p>A self-motivated, adaptable and responsible IT professional seeking to utilize technical skills developed through diverse work experiences.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#skills" class="btn btn-outline">View My Skills</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-shape"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Me</h2>
+                <p>Get to know more about my background and personal details</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Professional Profile</h3>
+                    <p>A self-motivated, adaptable and responsible citizen seeking a position which will utilize the professional and technical skills developed through past work experiences in different public and private fields. I have a methodical customer-focused approach to work and a strong drive to see things through to completion.</p>
+                    
+                    <div class="about-details">
+                        <div class="detail-card">
+                            <i class="fas fa-envelope"></i>
+                            <h4>Email</h4>
+                            <p>12reganronald@gmail.com</p>
+                        </div>
+                        <div class="detail-card">
+                            <i class="fas fa-phone"></i>
+                            <h4>Phone</h4>
+                            <p>+256 708510330</p>
+                            <p>+256 786336175</p>
+                        </div>
+                        <div class="detail-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h4>Location</h4>
+                            <p>Kampala Central Region</p>
+                            <p>Kampala, Uganda</p>
+                        </div>
+                        <div class="detail-card">
+                            <i class="fas fa-user"></i>
+                            <h4>Personal Info</h4>
+                            <p>DOB: August 31, 2001</p>
+                            <p>Gender: Male</p>
+                            <p>Nationality: Ugandan</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="detail-card" style="text-align: center; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                        <i class="fas fa-globe" style="font-size: 3rem;"></i>
+                        <h3>Connect With Me</h3>
+                        <p>LinkedIn: linkedin.com/in/kyamanywa-regan-17553a21b</p>
+                        <div class="social-links" style="justify-content: center; margin-top: 20px;">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section-light" style="background-color: var(--light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Education</h2>
+                <p>My academic background and qualifications</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item fade-in">
+                    <span class="date">Makerere University, Kampala</span>
+                    <div class="timeline-content">
+                        <h3>Bachelor of Information Systems and Technology</h3>
+                        <p>Graduated with a second class upper degree</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <span class="date">Alison Learning, Kampala</span>
+                    <div class="timeline-content">
+                        <h3>Diploma in Certified Information Systems Security Professional (CISSP 2019)</h3>
+                        <p>Graduated as a certified Information Systems Security Professional</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <span class="date">Bethany High School - Naalya, Kampala</span>
+                    <div class="timeline-content">
+                        <h3>Uganda Advanced Certificate of Education</h3>
+                        <p>Completed with all three principal passes</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <span class="date">Mbarara High School, Mbarara</span>
+                    <div class="timeline-content">
+                        <h3>Uganda Certificate of Education</h3>
+                        <p>Completed with a first division</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <span class="date">Quality Education Centre, Kampala</span>
+                    <div class="timeline-content">
+                        <h3>Primary Leaving Examinations</h3>
+                        <p>Completed with a division</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <span class="date">Virginia Commonwealth University & Kyambogo University</span>
+                    <div class="timeline-content">
+                        <h3>Employment First Policy and Practice Course (EFPP101)</h3>
+                        <p>Attained certificate of achievement</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="container">
+            <div class="section-title">
+                <h2>Work Experience</h2>
+                <p>My professional journey and roles</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item fade-in">
+                    <span class="date">Feb 2024 - Feb 2025</span>
+                    <div class="timeline-content">
+                        <h3>IT Operations Assistant</h3>
+                        <p><strong>Kampala Pharmaceutical Industries, Kampala</strong></p>
+                        <ul>
+                            <li>Assisted in the daily monitoring and maintenance of IT infrastructure</li>
+                            <li>Supported the IT team in troubleshooting hardware, software, and network issues</li>
+                            <li>Performed routine system backups and assisted in data recovery operations</li>
+                            <li>Implemented basic IT security protocols and conducted regular security audits</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <span class="date">May 2023 - Aug 2023</span>
+                    <div class="timeline-content">
+                        <h3>Data Clerk</h3>
+                        <p><strong>Uganda National Teachers Union (UNATU), Kampala</strong></p>
+                        <ul>
+                            <li>Responsible for populating databases for trade unions using Excel</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <span class="date">2019 - 2022</span>
+                    <div class="timeline-content">
+                        <h3>Team Captain</h3>
+                        <p><strong>Makerere Handball Club, Kampala</strong></p>
+                        <ul>
+                            <li>Provided direction, led by example, and motivated team members</li>
+                            <li>Facilitated communication, represented the team, and resolved conflicts</li>
+                            <li>Boosted team morale, fostered teamwork, and managed conflicts</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <span class="date">2020 - 2021</span>
+                    <div class="timeline-content">
+                        <h3>Junior Information Systems Officer Intern</h3>
+                        <p><strong>Ministry of Finance, Planning and Economic Development (MoFPED), Kampala</strong></p>
+                        <ul>
+                            <li>Networking internal and external networks used within the organization</li>
+                            <li>Software development and security maintenance</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <span class="date">2021 - 2022</span>
+                    <div class="timeline-content">
+                        <h3>Sales and Data Analyst</h3>
+                        <p><strong>Erudite Organization, Kampala</strong></p>
+                        <ul>
+                            <li>Developed project concepts and maintained optimal workflow</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-light" style="background-color: var(--light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Skills & Expertise</h2>
+                <p>My technical and professional capabilities</p>
+            </div>
+            <div class="skills-container">
+                <div class="skill-category fade-in">
+                    <h3>Technical Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Computer Network Operations</span>
+                        <span class="skill-tag">Computer Networking</span>
+                        <span class="skill-tag">Database Management</span>
+                        <span class="skill-tag">Microsoft Excel</span>
+                        <span class="skill-tag">Software Development</span>
+                        <span class="skill-tag">IT Security</span>
+                        <span class="skill-tag">Data Analysis</span>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3>Professional Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Entrepreneurship</span>
+                        <span class="skill-tag">Account Management</span>
+                        <span class="skill-tag">Financial Management</span>
+                        <span class="skill-tag">Customer Service</span>
+                        <span class="skill-tag">Export Operations</span>
+                        <span class="skill-tag">Executive Services</span>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3>Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Leadership</span>
+                        <span class="skill-tag">Communication</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Public Speaking</span>
+                        <span class="skill-tag">Teaching</span>
+                        <span class="skill-tag">Training</span>
+                        <span class="skill-tag">Research</span>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3>Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">English</span>
+                        <span class="skill-tag">Runyoro</span>
+                        <span class="skill-tag">Luganda</span>
+                        <span class="skill-tag">Swahili</span>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3>Hobbies & Interests</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Speech and debates</span>
+                        <span class="skill-tag">Mass sensitization writing</span>
+                        <span class="skill-tag">Sports</span>
+                        <span class="skill-tag">Socializing</span>
+                        <span class="skill-tag">Volunteering</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates">
+        <div class="container">
+            <div class="section-title">
+                <h2>Certificates</h2>
+                <p>My professional certifications and achievements</p>
+            </div>
+            <div class="certificates-grid">
+                <div class="certificate-card fade-in">
+                    <h3>Introduction to Cyber Security</h3>
+                    <span class="certificate-date">Jun 2024</span>
+                    <p>Comprehensive understanding of cybersecurity principles and practices</p>
+                </div>
+                <div class="certificate-card fade-in">
+                    <h3>2023 NSSF Career Expo</h3>
+                    <span class="certificate-date">Jul 2023</span>
+                    <p>Participated in career development and networking event</p>
+                </div>
+                <div class="certificate-card fade-in">
+                    <h3>Digital Marketing</h3>
+                    <span class="certificate-date">Apr 2023</span>
+                    <p>Acquired skills in digital marketing strategies and tools</p>
+                </div>
+                <div class="certificate-card fade-in">
+                    <h3>Introduction to Entrepreneurship and Export Readiness</h3>
+                    <span class="certificate-date">Sep 2023</span>
+                    <p>Gained knowledge in entrepreneurship and export business fundamentals</p>
+                </div>
+                <div class="certificate-card fade-in">
+                    <h3>Cisco Certified Network Associate</h3>
+                    <span class="certificate-date">Jun 2022</span>
+                    <p>Professional certification in networking technologies</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- References Section -->
+    <section id="references" class="section-light" style="background-color: var(--light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>References</h2>
+                <p>Professional contacts who can vouch for my skills and experience</p>
+            </div>
+            <div class="references-grid">
+                <div class="reference-card fade-in">
+                    <h3>Mr. Issa Gabangula</h3>
+                    <p>Makerere University College of Computing and Information Sciences, Kampala</p>
+                    <div class="reference-contact">
+                        <p>+256 756565411</p>
+                        <p>gabangulaissa@gmail.com</p>
+                    </div>
+                </div>
+                <div class="reference-card fade-in">
+                    <h3>Kuteesa Andrew</h3>
+                    <p>Andrine Logistics and Supplies Limited, Kampala</p>
+                    <div class="reference-contact">
+                        <p>+256 777 040 949</p>
+                        <p>kuteesas2@gmail.com</p>
+                    </div>
+                </div>
+                <div class="reference-card fade-in">
+                    <h3>Musoke Hannington</h3>
+                    <p>Makerere Handball Club, Kampala</p>
+                    <div class="reference-contact">
+                        <p>+256 754 614 162</p>
+                        <p>hannymusoke@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Get In Touch</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-envelope"></i> 12reganronald@gmail.com</li>
+                        <li><i class="fas fa-phone"></i> +256 708510330</li>
+                        <li><i class="fas fa-phone"></i> +256 786336175</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Kampala Central Region, Kampala, Uganda</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="contact-info">
+                        <li><a href="#about" style="color: white; text-decoration: none;">About Me</a></li>
+                        <li><a href="#education" style="color: white; text-decoration: none;">Education</a></li>
+                        <li><a href="#experience" style="color: white; text-decoration: none;">Experience</a></li>
+                        <li><a href="#skills" style="color: white; text-decoration: none;">Skills</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kyamanywa Regan Ronald. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Fade-in animation for elements
+        document.addEventListener('DOMContentLoaded', function() {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            
+            function checkFade() {
+                fadeElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementBottom = element.getBoundingClientRect().bottom;
+                    const isVisible = (elementTop < window.innerHeight - 100) && (elementBottom > 0);
+                    
+                    if (isVisible) {
+                        element.classList.add('visible');
+                    }
+                });
+            }
+            
+            // Initial check
+            checkFade();
+            
+            // Check on scroll
+            window.addEventListener('scroll', checkFade);
+        });
+    </script>
+</body>
+</html>
